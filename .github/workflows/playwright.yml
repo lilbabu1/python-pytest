@@ -14,4 +14,4 @@ jobs:
 
       - run: python -m pip install pytest-playwright pytest-asyncio
       - run: python -m playwright install --with-deps chromium
-      - run: python -m pytest dec/test_getb
+      - run: python -m pytest dec/test_getbytitle.py -v
